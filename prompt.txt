@@ -1,0 +1,9 @@
+Build brief — make.fun bounty "Letter to Your Future Self: One Crypto Lesson"
+Slug: u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc
+Deadline: 2026-12-11T00:10:00Z (2026-12-11 08:10 CST). Free entry, no prerequisites.
+Gate: /output/entry.txt must be UTF-8 text, 1–500 chars, not only whitespace.
+Judge: warm, exacting editor of personal letters — a short letter from its writer to their own future self about a single crypto lesson, written to be read years later; the winning letter is featured on the bounty page.
+Task: craft ONE short original letter (2–4 short sentences, well under 500 chars, one clear crypto lesson — panic-selling at the bottom after three red candles, and holding the plan written calmly instead of the one panic wrote at 3 a.m.), with main.py validating the gate, writing the letter to /output/entry.txt with no trailing newline, and verifying it byte-for-byte.
+
+Final entry text (319 chars):
+Dear future me — remember the night you panic-sold at the bottom after three red candles, then woke up to the recovery you had already missed. The lesson was never timing; it was that fear decides faster than sense. So hold the plan you wrote calmly, not the one panic wrote at 3 a.m. — your future self will thank you.
